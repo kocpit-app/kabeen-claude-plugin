@@ -8,6 +8,7 @@
     "url": "https://www.kabeen.io"
   },
   "homepage": "https://www.kabeen.io/en/docs/integration/mcp/overview",
+  "repository": "https://github.com/kocpit-app/kabeen-claude-plugin",
   "license": "MIT",
   "keywords": [
     "kabeen",
@@ -17,5 +18,8 @@
     "shadow-it",
     "finops"
   ],
-  "privacyPolicyUrl": "https://www.kabeen.io/en/legal/privacy"
+  "privacyPolicyUrl": "https://www.kabeen.io/en/legal/privacy",
+  "termsOfServiceUrl": "https://www.kabeen.io/en/legal/cgvu",
+  "supportUrl": "https://www.kabeen.io/en/contact",
+  "documentationUrl": "https://www.kabeen.io/en/docs/integration/mcp/overview"
 }

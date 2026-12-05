@@ -24,8 +24,8 @@ A Kabeen account. The first time Claude uses a Kabeen tool, a browser window ope
 
 ## Data and privacy
 
-Claude sends your requests to `api.kabeen.io` and receives the matching workspace data. Every change made through the plugin is recorded in the workspace audit history. Kabeen's privacy policy: https://www.kabeen.io/en/legal/privacy. Terms: https://www.kabeen.io/en/legal/cgvu.
+Claude sends your requests to `api.kabeen.io` and receives the matching workspace data. Every change made through the plugin is recorded in the workspace audit history. Kabeen's privacy policy: <https://www.kabeen.io/en/legal/privacy>. Terms: <https://www.kabeen.io/en/legal/cgvu>.
 
 ## Support
 
-Documentation: https://www.kabeen.io/en/docs/integration/mcp/overview. Contact: https://www.kabeen.io/en/contact.
+Documentation: <https://www.kabeen.io/en/docs/integration/mcp/overview>. Contact: <https://www.kabeen.io/en/contact>.
