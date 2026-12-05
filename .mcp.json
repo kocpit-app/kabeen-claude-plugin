@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kabeen": {
+      "type": "http",
+      "url": "https://api.kabeen.io/mcp"
+    }
+  }
+}

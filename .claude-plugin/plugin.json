@@ -1,0 +1,21 @@
+{
+  "name": "kabeen",
+  "displayName": "Kabeen",
+  "version": "1.0.0",
+  "description": "Explore and update your Kabeen workspace from Claude: application portfolio, shadow IT, SaaS usage and costs, data flows, infrastructure and teams.",
+  "author": {
+    "name": "Kabeen",
+    "url": "https://www.kabeen.io"
+  },
+  "homepage": "https://www.kabeen.io/en/docs/integration/mcp/overview",
+  "license": "MIT",
+  "keywords": [
+    "kabeen",
+    "saas-management",
+    "application-portfolio",
+    "it-mapping",
+    "shadow-it",
+    "finops"
+  ],
+  "privacyPolicyUrl": "https://www.kabeen.io/en/legal/privacy"
+}
