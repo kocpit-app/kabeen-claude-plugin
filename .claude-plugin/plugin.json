@@ -1,14 +1,13 @@
 {
   "name": "kabeen",
   "displayName": "Kabeen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Explore and update your Kabeen workspace from Claude: application portfolio, shadow IT, SaaS usage and costs, data flows, infrastructure and teams.",
   "author": {
     "name": "Kabeen",
     "url": "https://www.kabeen.io"
   },
   "homepage": "https://www.kabeen.io/en/docs/integration/mcp/overview",
-  "repository": "https://github.com/kocpit-app/kabeen-claude-plugin",
   "license": "MIT",
   "keywords": [
     "kabeen",
@@ -18,8 +17,5 @@
     "shadow-it",
     "finops"
   ],
-  "privacyPolicyUrl": "https://www.kabeen.io/en/legal/privacy",
-  "termsOfServiceUrl": "https://www.kabeen.io/en/legal/cgvu",
-  "supportUrl": "https://www.kabeen.io/en/contact",
-  "documentationUrl": "https://www.kabeen.io/en/docs/integration/mcp/overview"
+  "privacyPolicyUrl": "https://www.kabeen.io/en/legal/privacy"
 }
