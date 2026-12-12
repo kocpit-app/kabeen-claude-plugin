@@ -16,7 +16,7 @@ Kabeen is a French SaaS management and application mapping platform for IT depar
 - A connector to the Kabeen MCP server at `https://api.kabeen.io/mcp` (Streamable HTTP).
 - A `kabeen` skill that tells Claude how to use the Kabeen tools reliably: which tool answers which question, how Kabeen's data model works, and to confirm every write with you first.
 
-The plugin runs no local code, installs no package and contacts no other service.
+The plugin runs no local code and contacts no other service.
 
 ## Requirements
 
