@@ -100,7 +100,9 @@ Other pairs: a **server** is infrastructure, a **workstation** is an end-user ma
 | An ambiguous name, an IP address, a hostname, a serial number | `resolve_entity` |
 | How Kabeen works, deployment, privacy | `get_user_documentation` |
 
-Writes, each after the user's confirmation: `create_application`, `edit_application`, `create_flow`, `add_application_comment`, `manage_application_contracts`, `manage_application_technologies`, `manage_application_feature_suggestions`, `manage_application_categories`, `create_data`, `edit_data`, `link_application_to_data`, `create_server`, `edit_server`, `link_application_to_server`, `manage_network_equipment`, `update_resource_owners`, `create_announcement`.
+Writes, each after the user's confirmation: `create_application`, `edit_application`, `create_flow`, `edit_flow`, `delete_flow`, `add_application_comment`, `manage_application_contracts`, `manage_application_technologies`, `manage_application_feature_suggestions`, `manage_application_categories`, `create_data`, `edit_data`, `link_application_to_data`, `create_server`, `edit_server`, `link_application_to_server`, `manage_network_equipment`, `update_resource_owners`, `create_announcement`.
+
+To change or delete a documented data flow, take its id from `get_application_flows`. `edit_flow` changes only the fields it is given: source or target application, data objects carried (the whole list, or some added or removed), protocol, format, frequency, port, encryption, comment. `delete_flow` removes the flow and its attached documents, not the applications nor the data objects. Recap the flow (source, target, data) before either.
 
 ## Worked example
 
