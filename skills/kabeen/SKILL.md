@@ -100,7 +100,7 @@ Other pairs: a **server** is infrastructure, a **workstation** is an end-user ma
 | An ambiguous name, an IP address, a hostname, a serial number | `resolve_entity` |
 | How Kabeen works, deployment, privacy | `get_user_documentation` |
 
-Writes, each after the user's confirmation: `create_application`, `edit_application`, `create_flow`, `add_application_comment`, `manage_application_contracts`, `manage_application_technologies`, `manage_application_feature_suggestions`, `manage_application_categories`, `create_data`, `edit_data`, `link_application_to_data`, `create_server`, `edit_server`, `link_application_to_server`, `manage_network_equipment`, `update_resource_owners`, `create_announcement`.
+Writes, each after the user's confirmation: `create_application`, `edit_application`, `create_flow`, `add_application_comment`, `manage_application_contracts`, `manage_application_technologies`, `manage_application_feature_suggestions`, `manage_application_categories`, `create_data`, `edit_data`, `link_application_to_data`, `create_server`, `edit_server`, `link_application_to_server`, `manage_network_equipment`, `update_resource_owners`, `create_team_or_group` (a team group or a team, under the organization or a group from `get_organization_tree`), `create_announcement`.
 
 ## Worked example
 

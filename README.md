@@ -8,8 +8,8 @@ Kabeen is a French SaaS management and application mapping platform for IT depar
 - **Shadow IT**: review auto-discovered applications and unidentified web domains.
 - **Usage and costs**: adoption and satisfaction by application or team, TCO, budgets and upcoming renewals.
 - **Data and infrastructure**: data objects, application-to-application flows, servers, networks, cloud resources and workstations.
-- **Organization**: teams, responsibilities and workspace members.
-- **Changes**: create or edit applications, flows, data objects and servers, after you confirm each change.
+- **Organization**: teams and team groups, responsibilities and workspace members.
+- **Changes**: create or edit applications, flows, data objects and servers, create teams and team groups, after you confirm each change.
 
 ## What it contains
 
