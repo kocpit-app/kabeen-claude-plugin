@@ -97,10 +97,13 @@ Other pairs: a **server** is infrastructure, a **workstation** is an end-user ma
 | Who changed X, history of an object | `get_audit_history` |
 | Contracts of one app | `list_contracts` |
 | Technologies of one app | `list_application_technologies` |
+| The workspace's vendors (software publishers), to find one or add, rename or delete one | `manage_vendors` (`list`) |
 | An ambiguous name, an IP address, a hostname, a serial number | `resolve_entity` |
 | How Kabeen works, deployment, privacy | `get_user_documentation` |
 
-Writes, each after the user's confirmation: `create_application`, `edit_application`, `create_flow`, `add_application_comment`, `manage_application_contracts`, `manage_application_technologies`, `manage_application_feature_suggestions`, `manage_application_categories`, `create_data`, `edit_data`, `link_application_to_data`, `create_server`, `edit_server`, `link_application_to_server`, `manage_network_equipment`, `update_resource_owners`, `create_announcement`.
+Writes, each after the user's confirmation: `create_application`, `edit_application`, `create_flow`, `add_application_comment`, `manage_application_contracts`, `manage_application_technologies`, `manage_application_feature_suggestions`, `manage_application_categories`, `manage_vendors`, `create_data`, `edit_data`, `link_application_to_data`, `create_server`, `edit_server`, `link_application_to_server`, `manage_network_equipment`, `update_resource_owners`, `create_announcement`.
+
+`manage_vendors` lists, creates, updates and deletes the workspace's vendors. The shared vendors of the Kabeen catalog are read only: they are listed and linked, never changed. A vendor still linked to applications or contracts is not deleted: tell the user what it is linked to and let them unlink it first (an application's vendor with `edit_application`, a contract's with `manage_contracts`).
 
 ## Worked example
 
